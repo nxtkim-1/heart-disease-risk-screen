@@ -39,9 +39,3 @@ The processed Cleveland file (303 patients, 13 features) is hash-checked and not
 ### D7. Numbers in the repo come from the code in the repo
 
 - Choice: reports/metrics.json is committed, and tests/test_train.py fails if a fresh run produces different numbers. tests/test_readme.py keeps the README consistent with the repository state. CI on every push runs pytest plus a gitleaks scan over the full git history (.github/workflows/ci.yml).
-
-## Interview questions this doc should let the owner answer
-
-- The test AUC is 0.944 but CV says 0.896. Which one do you quote, and why?
-- Someone edits two rows in the data file and pushes. What fails, and where?
-- Why is accuracy not in the results table?
